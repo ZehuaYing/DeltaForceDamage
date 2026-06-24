@@ -279,4 +279,19 @@ armors = [
         "armor_level": 5,
         "durability": 125,
     },
+    {
+        "name": "特里克",
+        "armor_level": 6,
+        "durability": 125,
+    },
+    {
+        "name": "金刚",
+        "armor_level": 6,
+        "durability": 140,
+    },
+    {
+        "name": "泰坦",
+        "armor_level": 6,
+        "durability": 150,
+    },
 ]

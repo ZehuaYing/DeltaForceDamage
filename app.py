@@ -63,4 +63,5 @@ if st.button("计算", type="primary", use_container_width=True):
         st.write(f"武器：{weapon['name']}")
         st.write(format_bullet_level(bullet))
         st.write(format_armor(armor))
+        st.write(f"甲伤倍率：{result['armor_damage_multiplier']:.2f}")
         st.caption("穿护甲致死时间会根据子弹等级、护甲等级和护甲耐久计算。")
